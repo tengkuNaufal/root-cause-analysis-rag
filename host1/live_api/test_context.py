@@ -11,12 +11,37 @@ from .test_agent import engine,run_engine
 
 
 class ContextTests(unittest.TestCase):
+    def test_cli_reference_preserves_unusual_observed_values_and_evidence_ids(self):
+        fact=dict(type='setting',router='r4',anomaly=True,key='interface/eth9/ospf_area',
+                  expected='0.0.0.7',observed='0.0.0.21')
+        refs=[{'payload':dict(id='e17',kind='telemetry',content=canonical(fact).decode())}]
+        before=deepcopy(refs)
+        prompt=model_prompt(refs,False)
+        body=json.loads(prompt.split('<|start_header_id|>user<|end_header_id|>\n\n')[1].split('<|eot_id|>')[0])
+        self.assertEqual(body['final_check']['direct_observations'],[dict(id='e17',**fact)])
+        self.assertEqual(refs,before)
+        self.assertEqual(len(body['final_check']['applicable_cli_reference']),1)
+        self.assertNotIn('Hello interval repair',prompt)
+        self.assertNotIn('fault_id',prompt)
+
     def test_all_causal_deviations_survive_and_only_repetitive_protocols_are_limited(self):
         facts=[dict(type='protocol',router='r'+str(n),anomaly=True) for n in range(1,7)]
         facts.append(dict(type='setting',router='r5',anomaly=True,key='bgp/networks',expected=['192.0.2.0/24'],observed=[]))
         before=deepcopy(facts);chosen,alarms=select_observations(facts)
         self.assertEqual([i for i,_ in chosen],[6,4]);self.assertEqual(len(alarms),7)
         self.assertEqual(facts,before)
+
+    def test_budget_removes_only_repeated_values_and_keeps_original_evidence(self):
+        fact=dict(type='setting',router='r4',anomaly=True,key='interface/eth9/ospf_area',
+                  expected='0.0.0.7',observed='0.0.0.21',detail='x'*1200)
+        refs=[{'payload':dict(id='e17',kind='telemetry',content=canonical(fact).decode())},
+              {'payload':dict(id='e18',kind='documentation',content=canonical({'content':'y'*2000}).decode())}]
+        prompt=model_prompt(refs,False)
+        body=json.loads(prompt.split('<|start_header_id|>user<|end_header_id|>\n\n')[1].split('<|eot_id|>')[0])
+        self.assertEqual(body['final_check']['direct_observations'],[{'id':'e17'}])
+        self.assertEqual(body['evidence'][0]['content'],fact)
+        self.assertEqual(body['evidence'][1]['content'],{'content':'y'*2000})
+        self.assertLessEqual(len(prompt.encode())+OUTPUT+128,CONTEXT)
 
     def test_too_many_direct_deviations_fail_closed_instead_of_hiding_one(self):
         with self.assertRaisesRegex(ValueError,'too_many'):
