@@ -1,5 +1,27 @@
 # Status kesiapan Host 1
 
+## Uji terarah setelah pilot kedua — 28 November 2026
+
+API kini memakai prompt `live-10-budget-cli-named` (physical: `live-10-budget-cli-physical`).
+Referensi sintaks dipilih berdasarkan setting terukur, dengan pengulangan fakta langsung
+di akhir prompt. Bila anggaran hampir habis, hanya salinan pengulangan yang diganti ID;
+evidence asli, dokumentasi dan graf tetap dipertahankan. Model tetap memilih diagnosis
+dan seluruh argumen perintah; linter dan guard baseline tetap berlaku.
+
+F07/F10/F13/F16/F22/F25 × zero_shot/text_rag/graph_rag: **18/18 diagnosis kelas/router
+benar dan pulih oleh agen**, tanpa fallback, job gagal atau proposal ditolak.
+Median pemulihan: zero-shot 12,888; text RAG 13,449; graph RAG 14,906 detik.
+Target <10 detik 0/18. Ini satu percobaan per cell pada enam lokasi pengembangan,
+bukan benchmark resmi atau bukti seluruh lokasi fault sudah berhasil.
+
+Bukti lokal: `data/host2/targeted-v10-20261128T125843Z/results.jsonl` dan `summary.json`.
+Percobaan v8/v9 yang gagal tetap tersimpan pada folder `targeted-v8-*`/`targeted-v9-*`.
+Baseline akhir lulus enam router dan ping 30/30; API ready/idle. Regresi 63 tes lulus.
+Siap melanjutkan pilot ketiga ke folder baru `data/host2/pilot3`, setelah koordinasi
+satu operator runner. Review kelompok diperlukan sebelum merge; belum commit/push.
+
+Bagian berikut merupakan status historis sebelum pilot dua host.
+
 Pembaruan 28 November 2026. Panduan dan bukti lengkap: [READINESS.md](READINESS.md).
 
 | Bagian | Status |

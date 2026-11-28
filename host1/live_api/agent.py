@@ -50,12 +50,39 @@ PROFILE=ROOT/'host1/ollama_host/inference-profile.json'
 
 
 def model_prompt(refs,physical_only):
-    return ('<|begin_of_text|><|start_header_id|>system<|end_header_id|>\n\n'+(SYSTEM if physical_only else NAMED_SYSTEM)+
+    telemetry=[{'id':r['payload']['id'],**json.loads(r['payload']['content'])}
+               for r in refs if r['payload']['kind']=='telemetry']
+    direct=[f for f in telemetry if f.get('type') in ('setting','physical') and f.get('anomaly')]
+    keys=[f.get('key','') for f in direct]
+    # Select CLI documentation by observed setting names, never by a fault catalogue.
+    # These are syntax rules, not an instantiated diagnosis or repair command.
+    rules=[]
+    if any(k.endswith('/ospf_area') for k in keys):
+        rules.append('Area replacement requires FOUR lines: configure terminal; interface <interface from key>; no ip ospf area <observed>; ip ospf area <expected>. Omitting the removal fails on FRR.')
+    if any(k.endswith('/ospf_hello') for k in keys):
+        rules.append('Hello interval args syntax: ["configure terminal","interface IF","ip ospf hello-interval EXPECTED"]. Substitute IF from the key and EXPECTED from expected, including when expected is 1.')
+    if any('/ospf_auth' in k or '/ospf_key' in k for k in keys):
+        rules.append('For expected authentication null and expected key IDs []: configure terminal; interface <interface from key>; no ip ospf message-digest-key <each observed key ID>; no ip ospf authentication. The key deletion line ends after the ID, without md5 or a password.')
+    if any(k.endswith('/shutdown') for k in keys):
+        rules.append('Restore expected shutdown false with configure terminal; router bgp <expected_bgp_asn>; no neighbor <peer IP from key> shutdown. The word no is mandatory. Never output neighbor ... shutdown.')
+    if 'bgp/networks' in keys:
+        rules.append('A bgp/networks setting with expected prefixes absent from observed is bgp_missing_network on that setting router, not a downstream router reporting missing_services. Use configure terminal; router bgp <expected_bgp_asn>; address-family ipv4 unicast; network <each missing expected prefix>. Null observed means an empty list.')
+    if any(k.startswith(('route_map/','prefix_list/')) for k in keys):
+        rules.append('New inbound policy entries with expected null: configure terminal; no route-map <name from key> <permit or deny from key> <sequence from key>; no ip prefix-list <name from key> seq <sequence from key>. Remove introduced entries only. Do not change neighbors, their remote AS, or existing policy attachments.')
+    def render(repeated):
+      return ('<|begin_of_text|><|start_header_id|>system<|end_header_id|>\n\n'+(SYSTEM if physical_only else NAMED_SYSTEM)+
         '<|eot_id|><|start_header_id|>user<|end_header_id|>\n\n'+canonical({
             'task':'Diagnose measured deviations; propose the minimal baseline repair or abstain. Graph tables use columns/rows.',
             'evidence':[{'id':r['payload']['id'],'kind':r['payload']['kind'],
-                         'content':json.loads(r['payload']['content'])} for r in refs]}).decode()+
+                         'content':json.loads(r['payload']['content'])} for r in refs],
+            'final_check':{'direct_observations':repeated,'applicable_cli_reference':rules,
+                'instruction':'Base blame on direct observed deviations above. Protocol symptoms on other routers do not override setting evidence. Copy measured router, expected values, ASN and key components exactly. Replace every syntax placeholder using evidence. Each args element is ONE CLI line; never include semicolons, explanations or instructions in args. The first vtysh element must equal "configure terminal" exactly. Check all required CLI lines before responding.'}}).decode()+
         '<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n')
+    prompt=render(direct)
+    if len(prompt.encode())+OUTPUT+128>CONTEXT:
+        # Only remove the repeated copy. Every original evidence value remains above.
+        prompt=render([{'id':f['id']} for f in direct])
+    return prompt
 
 class DiagnosisDraft(Strict):
     status: Literal['hypothesis','abstain']
@@ -358,7 +385,7 @@ class DiagnosisEngine:
             evidence=[r['manifest'] for r in refs],timing=dict(collection_seconds=meta['completed_monotonic']-meta['started_monotonic'],
                 retrieval_seconds=max(0,after_context-meta['completed_monotonic']),reasoning_seconds=reasoning_seconds,validation_seconds=max(0,end-after_context-reasoning_seconds),total_seconds=end-tick),
             provenance=dict(synthetic=False,inventory_sha256=meta['inventory_sha256'],capture_sha256=meta['facts_sha256'],agent_version='live-bounded-2-diagnosis-preserved',
-                gate_version='live-bounded-1',prompt_version='live-7-focused-physical' if physical_only else 'live-7-focused-named',retriever_version='none' if req['variant']=='zero_shot' or not called else 'host1-hybrid-3',
+                gate_version='live-bounded-1',prompt_version='live-10-budget-cli-physical' if physical_only else 'live-10-budget-cli-named',retriever_version='none' if req['variant']=='zero_shot' or not called else 'host1-hybrid-3',
                 model_profile=self.profile['model'],model_digest=self.profile['expected_digest'],model_options={**self.profile['options'],'num_ctx':CONTEXT,'num_predict':OUTPUT},
                 actual_variant=req['variant'],model_evidence_ids=called,selection_notes=[reason] if reason else [
                     'Model diagnosis/proposals; observed baseline repair checked; execution disabled in diagnosis API.',
