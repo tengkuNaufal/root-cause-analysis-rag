@@ -1,0 +1,11 @@
+gt_class,zero_shot,text_rag,graph_rag,rule_based
+bgp_inbound_filter,1.0,1.0,1.0,1.0
+bgp_missing_network,1.0,1.0,1.0,1.0
+bgp_neighbor_shutdown,1.0,1.0,1.0,1.0
+bgp_wrong_remote_as,1.0,1.0,1.0,1.0
+link_down,0.7333333333333333,1.0,0.9333333333333333,1.0
+mtu_mismatch,1.0,1.0,1.0,1.0
+ospf_area_mismatch,1.0,1.0,1.0,1.0
+ospf_auth_mismatch,1.0,1.0,1.0,1.0
+ospf_hello_mismatch,1.0,1.0,1.0,1.0
+wrong_ip_address,1.0,1.0,1.0,1.0

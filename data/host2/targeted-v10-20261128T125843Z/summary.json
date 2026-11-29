@@ -1,0 +1,40 @@
+{
+  "source": "data\\host2\\targeted-v10-20261128T125843Z\\results.jsonl",
+  "sha256": "e86524aa06ad8e6c0e8414d936d80b6f665a9805b90f661d418d858ed037dfad",
+  "runs": 18,
+  "agent_recovered": 18,
+  "fallbacks": 0,
+  "failed": 0,
+  "variants": {
+    "graph_rag": {
+      "runs": 6,
+      "median_recovery_s": 14.905999999999999,
+      "min_s": 11.31,
+      "max_s": 20.252,
+      "under_10_s": 0,
+      "prompt_versions": [
+        "live-10-budget-cli-named"
+      ]
+    },
+    "text_rag": {
+      "runs": 6,
+      "median_recovery_s": 13.4485,
+      "min_s": 10.294,
+      "max_s": 16.014,
+      "under_10_s": 0,
+      "prompt_versions": [
+        "live-10-budget-cli-named"
+      ]
+    },
+    "zero_shot": {
+      "runs": 6,
+      "median_recovery_s": 12.888,
+      "min_s": 10.218,
+      "max_s": 15.307,
+      "under_10_s": 0,
+      "prompt_versions": [
+        "live-10-budget-cli-named"
+      ]
+    }
+  }
+}
