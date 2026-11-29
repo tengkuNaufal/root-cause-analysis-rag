@@ -1,0 +1,27 @@
+{
+  "current_commit": "41bc09da0b224d6108f83affc3429955bb447c5e",
+  "sources": {
+    "pilot3": {
+      "sha256": "fd6795ff1d68755671d79a5c264eeb098ef74ed0a184ba09ce35601ea7f50568",
+      "rows": 120,
+      "unique_cells": 120,
+      "trials": [
+        1
+      ],
+      "fallbacks": 4
+    },
+    "benchmark-final-01": {
+      "sha256": "479204a31077224f296acfe0324dc4b99a384fc30c1eccaae6bde3b0392a85c8",
+      "rows": 600,
+      "unique_cells": 600,
+      "trials": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fallbacks": 12
+    }
+  }
+}

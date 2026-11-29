@@ -1,0 +1,3 @@
+{"event": "start", "plan_order": 28, "attempt": 1, "fault_id": "F10", "variant": "graph_rag", "trial": 1, "catalog_sha256": "e3b0ca1955439c057604a0d2eb6c20a5dcc937866999ca640601867e2927116b"}
+{"event": "request", "plan_order": 28, "attempt": 1, "request": {"contract_version": "live.v1-draft2", "request_id": "be2aa44d-5cab-42d8-9142-a9c023672cf5", "lab": "rca", "variant": "graph_rag", "symptom_detected_at_utc": "2026-11-28T12:40:54.949399Z", "execution_allowed": false}}
+{"event": "job", "plan_order": 28, "attempt": 1, "job_id": "04257a34-f4e2-4289-becb-0ecb5d4cdbf2"}

@@ -1,0 +1,214 @@
+[
+  {
+    "fault": "F10",
+    "variant": "graph_rag",
+    "status": "completed",
+    "diagnosis": "ospf_area_mismatch",
+    "router": "r1",
+    "agent_recovered": false,
+    "recovered": true,
+    "proposal": {
+      "candidate_count": 1,
+      "code": "proposal_does_not_restore_observed_baseline",
+      "commands_sha256": "270fe79ba9dcaf26cd8fe30d15344f1c72916ab0fe8dfe3635c9df1e4bec3d41",
+      "policy_version": "host1-policy-v2",
+      "stage": "guard",
+      "status": "rejected",
+      "version": 1
+    },
+    "error": null,
+    "prompt": "live-7-focused-named",
+    "agent_version": "live-bounded-2-diagnosis-preserved",
+    "recovery_seconds": null,
+    "source": "data\\host2\\demo\\20261128T124051Z-F10-graph_rag\\results.jsonl",
+    "job_id": "04257a34-f4e2-4289-becb-0ecb5d4cdbf2"
+  },
+  {
+    "fault": "F07",
+    "variant": "graph_rag",
+    "status": "completed",
+    "diagnosis": "ospf_hello_mismatch",
+    "router": "r2",
+    "agent_recovered": false,
+    "recovered": true,
+    "proposal": {
+      "candidate_count": 1,
+      "code": "proposal_does_not_restore_observed_baseline",
+      "commands_sha256": "eb10c5fa8980e88a0ea86c41648f4021aae7fc771a243a9809894a12a24e7ffb",
+      "policy_version": "host1-policy-v2",
+      "stage": "guard",
+      "status": "rejected",
+      "version": 1
+    },
+    "error": null,
+    "prompt": "live-7-focused-named",
+    "agent_version": "live-bounded-2-diagnosis-preserved",
+    "recovery_seconds": null,
+    "source": "data\\host2\\targeted-v7-20261128T124211Z\\results.jsonl",
+    "job_id": "a2f726f1-d14e-44a0-82f4-ecbeff948929"
+  },
+  {
+    "fault": "F19",
+    "variant": "graph_rag",
+    "status": "completed",
+    "diagnosis": "bgp_wrong_remote_as",
+    "router": "r2",
+    "agent_recovered": true,
+    "recovered": true,
+    "proposal": {
+      "status": "available"
+    },
+    "error": null,
+    "prompt": "live-7-focused-named",
+    "agent_version": "live-bounded-2-diagnosis-preserved",
+    "recovery_seconds": 22.897,
+    "source": "data\\host2\\targeted-v7-20261128T124211Z\\results.jsonl",
+    "job_id": "e3358455-0c4c-4b01-b80a-8f1ac5e22fe9"
+  },
+  {
+    "fault": "F01",
+    "variant": "graph_rag",
+    "status": "completed",
+    "diagnosis": "mtu_mismatch",
+    "router": "r1",
+    "agent_recovered": true,
+    "recovered": true,
+    "proposal": {
+      "status": "available"
+    },
+    "error": null,
+    "prompt": "live-7-focused-physical",
+    "agent_version": "live-bounded-2-diagnosis-preserved",
+    "recovery_seconds": 10.541,
+    "source": "data\\host2\\targeted-v7-20261128T124211Z\\results.jsonl",
+    "job_id": "c60fa4b0-933f-4b16-83a3-552ddc2957be"
+  },
+  {
+    "fault": "F13",
+    "variant": "graph_rag",
+    "status": "completed",
+    "diagnosis": "ospf_auth_mismatch",
+    "router": "r1",
+    "agent_recovered": false,
+    "recovered": true,
+    "proposal": {
+      "candidate_count": 1,
+      "code": "proposed_patch_rejected_by_linter",
+      "commands_sha256": "5f4fc578cdca9f74826b3d16483453683775e246b9f937e9bc74e5e257d08a01",
+      "policy_version": "host1-policy-v2",
+      "stage": "lint",
+      "status": "rejected",
+      "version": 1
+    },
+    "error": null,
+    "prompt": "live-7-focused-named",
+    "agent_version": "live-bounded-2-diagnosis-preserved",
+    "recovery_seconds": null,
+    "source": "data\\host2\\targeted-v7-20261128T124211Z\\results.jsonl",
+    "job_id": "9e61bb42-b72b-460e-8982-264b969c5398"
+  },
+  {
+    "fault": "F04",
+    "variant": "graph_rag",
+    "status": "completed",
+    "diagnosis": "link_down",
+    "router": "r1",
+    "agent_recovered": true,
+    "recovered": true,
+    "proposal": {
+      "status": "available"
+    },
+    "error": null,
+    "prompt": "live-7-focused-physical",
+    "agent_version": "live-bounded-2-diagnosis-preserved",
+    "recovery_seconds": 8.295,
+    "source": "data\\host2\\targeted-v7-20261128T124211Z\\results.jsonl",
+    "job_id": "9907e415-ebc0-4f2b-a1d7-5c82192d6767"
+  },
+  {
+    "fault": "F25",
+    "variant": "graph_rag",
+    "status": "job_failed",
+    "diagnosis": null,
+    "router": null,
+    "agent_recovered": false,
+    "recovered": true,
+    "proposal": null,
+    "error": {
+      "code": "diagnosis_not_supported_by_observations",
+      "message": "Read-only live diagnosis did not complete.",
+      "retryable": false
+    },
+    "prompt": null,
+    "agent_version": null,
+    "recovery_seconds": null,
+    "source": "data\\host2\\targeted-v7-20261128T124211Z\\results.jsonl",
+    "job_id": "d2c188c6-5f30-40a4-a39c-7a987e4b948c"
+  },
+  {
+    "fault": "F22",
+    "variant": "graph_rag",
+    "status": "completed",
+    "diagnosis": "bgp_inbound_filter",
+    "router": "r3",
+    "agent_recovered": false,
+    "recovered": true,
+    "proposal": {
+      "candidate_count": 1,
+      "code": "proposed_patch_rejected_by_linter",
+      "commands_sha256": "fc8282ac9e11fcbdde156d1b24ff971df7631a7d5f6ec312ac3a815aa735bacc",
+      "policy_version": "host1-policy-v2",
+      "stage": "lint",
+      "status": "rejected",
+      "version": 1
+    },
+    "error": null,
+    "prompt": "live-7-focused-named",
+    "agent_version": "live-bounded-2-diagnosis-preserved",
+    "recovery_seconds": null,
+    "source": "data\\host2\\targeted-v7-20261128T124211Z\\results.jsonl",
+    "job_id": "b0474525-f2db-404c-b466-0760759977ac"
+  },
+  {
+    "fault": "F16",
+    "variant": "graph_rag",
+    "status": "completed",
+    "diagnosis": "bgp_neighbor_shutdown",
+    "router": "r1",
+    "agent_recovered": false,
+    "recovered": true,
+    "proposal": {
+      "candidate_count": 1,
+      "code": "proposed_patch_rejected_by_linter",
+      "commands_sha256": "694aa5b75bc3af9a586be22768198069251f84969e3a47e90228a8e9bc280698",
+      "policy_version": "host1-policy-v2",
+      "stage": "lint",
+      "status": "rejected",
+      "version": 1
+    },
+    "error": null,
+    "prompt": "live-7-focused-named",
+    "agent_version": "live-bounded-2-diagnosis-preserved",
+    "recovery_seconds": null,
+    "source": "data\\host2\\targeted-v7-20261128T124211Z\\results.jsonl",
+    "job_id": "4585eef2-f058-4064-bc56-7916e76b3533"
+  },
+  {
+    "fault": "F28",
+    "variant": "graph_rag",
+    "status": "completed",
+    "diagnosis": "wrong_ip_address",
+    "router": "r1",
+    "agent_recovered": true,
+    "recovered": true,
+    "proposal": {
+      "status": "available"
+    },
+    "error": null,
+    "prompt": "live-7-focused-named",
+    "agent_version": "live-bounded-2-diagnosis-preserved",
+    "recovery_seconds": 13.504,
+    "source": "data\\host2\\targeted-v7-20261128T124211Z\\results.jsonl",
+    "job_id": "65491771-a490-48d3-825b-39e4cce40078"
+  }
+]

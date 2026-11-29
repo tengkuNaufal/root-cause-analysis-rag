@@ -1,0 +1,9 @@
+{
+  "attempt_policy": "reject",
+  "input_rows": 120,
+  "selected_rows": 120,
+  "excluded_rows": 0,
+  "excluded": [],
+  "source_sha256": "7c0478ef89d0053e544b2baea7d78ffd89ecf35a2336fa36bc33089b68406792",
+  "catalog_sha256": "e3b0ca1955439c057604a0d2eb6c20a5dcc937866999ca640601867e2927116b"
+}

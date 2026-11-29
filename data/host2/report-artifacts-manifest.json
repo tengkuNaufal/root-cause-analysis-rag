@@ -1,0 +1,449 @@
+{
+  "schema_version": 1,
+  "files": [
+    {
+      "path": "bench/baseline_configs.json",
+      "bytes": 444,
+      "sha256": "a2286beeef4e46cb2dd028499fc3b0a97db042a9b11b840ac482d5ff8fa235e3",
+      "category": "development"
+    },
+    {
+      "path": "bench/baseline_routes.json",
+      "bytes": 1374,
+      "sha256": "c2ab878618bb04f26cb0de54e56cd8aae4326485f5c1b274e4ee038fb9c17604",
+      "category": "development"
+    },
+    {
+      "path": "bench/evaluation-comparison/accuracy_by_class.csv",
+      "bytes": 489,
+      "sha256": "a1a578e14b483ded27599fa4c09d0493828499211caa368c91b52d9ea62b7e1b",
+      "category": "development"
+    },
+    {
+      "path": "bench/evaluation-comparison/boxplot_diagnosis_time.png",
+      "bytes": 25422,
+      "sha256": "7bb90ea1e440a6688c6c8af909962bf2f0e701d786089845bd5408e6484070c6",
+      "category": "development"
+    },
+    {
+      "path": "bench/evaluation-comparison/boxplot_recovery_time.png",
+      "bytes": 29447,
+      "sha256": "ce8a66a92bc58ab6d03e365567ab8b2459236ad0e0f740a2058b8ecec132c546",
+      "category": "development"
+    },
+    {
+      "path": "bench/evaluation-comparison/metrics_by_variant.csv",
+      "bytes": 1616,
+      "sha256": "ca44db47a5432c12f766bba2565f40e9965c467cc62243a0b8f52a1276501789",
+      "category": "development"
+    },
+    {
+      "path": "bench/evaluation-comparison/report.md",
+      "bytes": 3910,
+      "sha256": "7fe5804f054bf4eda2e04938f08323785fda3affc3e9b0455aa0b4e9e6b9b0f9",
+      "category": "development"
+    },
+    {
+      "path": "bench/evaluation-comparison/runs_scored.csv",
+      "bytes": 29255,
+      "sha256": "0527167ce6d9cfbd7ff0c3c4e5b2ecb71f337227e29459671b14bc6349ba005c",
+      "category": "development"
+    },
+    {
+      "path": "bench/evaluation-comparison/selection.json",
+      "bytes": 302,
+      "sha256": "81f81c8581367cb465c9b74775b1429e2087db85bffc4feb0967cad03785892f",
+      "category": "development"
+    },
+    {
+      "path": "bench/journal.jsonl",
+      "bytes": 57537,
+      "sha256": "adac8cab51500caea56235ab14f0e262072979c43f7c112ad593a3d6dd623bf4",
+      "category": "development"
+    },
+    {
+      "path": "bench/results.jsonl",
+      "bytes": 452411,
+      "sha256": "7c0478ef89d0053e544b2baea7d78ffd89ecf35a2336fa36bc33089b68406792",
+      "category": "development"
+    },
+    {
+      "path": "benchmark-final-01/baseline_configs.json",
+      "bytes": 444,
+      "sha256": "a2286beeef4e46cb2dd028499fc3b0a97db042a9b11b840ac482d5ff8fa235e3",
+      "category": "benchmark_final"
+    },
+    {
+      "path": "benchmark-final-01/baseline_routes.json",
+      "bytes": 1374,
+      "sha256": "c2ab878618bb04f26cb0de54e56cd8aae4326485f5c1b274e4ee038fb9c17604",
+      "category": "benchmark_final"
+    },
+    {
+      "path": "benchmark-final-01/evaluation/accuracy_by_class.csv",
+      "bytes": 429,
+      "sha256": "a5e2c9f932ad0dccc83cd1912afd20b5a14019b79bb2fd0099517dab27d0a0e6",
+      "category": "benchmark_final"
+    },
+    {
+      "path": "benchmark-final-01/evaluation/boxplot_diagnosis_time.png",
+      "bytes": 23865,
+      "sha256": "997a539ac8abdd9e41955606216a610520de0ff510d385f794c7d56d9403cf3b",
+      "category": "benchmark_final"
+    },
+    {
+      "path": "benchmark-final-01/evaluation/boxplot_recovery_time.png",
+      "bytes": 29642,
+      "sha256": "a59c117eb7c350ad5ae6354e15477938fc23da7f763fae6ac43c8d95e19f875e",
+      "category": "benchmark_final"
+    },
+    {
+      "path": "benchmark-final-01/evaluation/comparison-audit.json",
+      "bytes": 592,
+      "sha256": "7a27a96acbc2c816cd98e79764b166de28f22df01d5df6a12c6f758e12f5cad6",
+      "category": "benchmark_final"
+    },
+    {
+      "path": "benchmark-final-01/evaluation/metrics_by_variant.csv",
+      "bytes": 1622,
+      "sha256": "5e15b123e68a0424388c4b15cb6d90dcc2d58bad89607b89d8dfb3c5b4634375",
+      "category": "benchmark_final"
+    },
+    {
+      "path": "benchmark-final-01/evaluation/pilot3-comparison.csv",
+      "bytes": 986,
+      "sha256": "be4c76f61aa4d2ad3093253048e1adcaba2ab5a271bd2ca8c8a3691873406ded",
+      "category": "benchmark_final"
+    },
+    {
+      "path": "benchmark-final-01/evaluation/report.md",
+      "bytes": 3953,
+      "sha256": "e3fb1bcc83e36ab64d584cde31ebfd24b9f5b60eed9936b4b3efd8221dd7295d",
+      "category": "benchmark_final"
+    },
+    {
+      "path": "benchmark-final-01/evaluation/runs_scored.csv",
+      "bytes": 148282,
+      "sha256": "4dc47442ca84326e4a049edc55387461c2c785261005a4749fb5ef2850577b52",
+      "category": "benchmark_final"
+    },
+    {
+      "path": "benchmark-final-01/evaluation/selection.json",
+      "bytes": 302,
+      "sha256": "259b6aaf0a514f4eab20e59ad796d6ee456dfd1284c4540a58d1b702fe6915ae",
+      "category": "benchmark_final"
+    },
+    {
+      "path": "benchmark-final-01/journal.jsonl",
+      "bytes": 287676,
+      "sha256": "ab1ef36e17054dd743b1fb38c8d3d47d9df09fa63047a201edd1d66609b8f3b1",
+      "category": "benchmark_final"
+    },
+    {
+      "path": "benchmark-final-01/results.jsonl",
+      "bytes": 3479815,
+      "sha256": "479204a31077224f296acfe0324dc4b99a384fc30c1eccaae6bde3b0392a85c8",
+      "category": "benchmark_final"
+    },
+    {
+      "path": "demo/20261128T124051Z-F10-graph_rag/baseline_configs.json",
+      "bytes": 444,
+      "sha256": "a2286beeef4e46cb2dd028499fc3b0a97db042a9b11b840ac482d5ff8fa235e3",
+      "category": "development"
+    },
+    {
+      "path": "demo/20261128T124051Z-F10-graph_rag/baseline_routes.json",
+      "bytes": 1374,
+      "sha256": "c2ab878618bb04f26cb0de54e56cd8aae4326485f5c1b274e4ee038fb9c17604",
+      "category": "development"
+    },
+    {
+      "path": "demo/20261128T124051Z-F10-graph_rag/journal.jsonl",
+      "bytes": 573,
+      "sha256": "063c277df4aaff36e668299cb33c5d5485e32442f971b2a93bb728511980519f",
+      "category": "development"
+    },
+    {
+      "path": "demo/20261128T124051Z-F10-graph_rag/results.jsonl",
+      "bytes": 6874,
+      "sha256": "f4fe806f78c76058ab9bc17da03cf72fd1c258c295e830f8630cb0b911f2c10a",
+      "category": "development"
+    },
+    {
+      "path": "pilot-f01/baseline_configs.json",
+      "bytes": 444,
+      "sha256": "a2286beeef4e46cb2dd028499fc3b0a97db042a9b11b840ac482d5ff8fa235e3",
+      "category": "development"
+    },
+    {
+      "path": "pilot-f01/baseline_routes.json",
+      "bytes": 1374,
+      "sha256": "c2ab878618bb04f26cb0de54e56cd8aae4326485f5c1b274e4ee038fb9c17604",
+      "category": "development"
+    },
+    {
+      "path": "pilot-f01/journal.jsonl",
+      "bytes": 576,
+      "sha256": "e99c3b0eedb83c0b3c498bee1b0b0ead9736847570aa01bb23ff190cc5acfffd",
+      "category": "development"
+    },
+    {
+      "path": "pilot-f01/results.jsonl",
+      "bytes": 7195,
+      "sha256": "759501a6f95ffc5b36365e521e21e2800c7fa02355c2c63b09aaf522f22da7b9",
+      "category": "development"
+    },
+    {
+      "path": "pilot2/baseline_configs.json",
+      "bytes": 444,
+      "sha256": "a2286beeef4e46cb2dd028499fc3b0a97db042a9b11b840ac482d5ff8fa235e3",
+      "category": "development"
+    },
+    {
+      "path": "pilot2/baseline_routes.json",
+      "bytes": 1374,
+      "sha256": "c2ab878618bb04f26cb0de54e56cd8aae4326485f5c1b274e4ee038fb9c17604",
+      "category": "development"
+    },
+    {
+      "path": "pilot2/evaluation-comparison/accuracy_by_class.csv",
+      "bytes": 459,
+      "sha256": "f85b80d9e6b6d7071cd01ec914465af7eee2f5b972cfa08366d337530c2b65aa",
+      "category": "development"
+    },
+    {
+      "path": "pilot2/evaluation-comparison/boxplot_diagnosis_time.png",
+      "bytes": 25780,
+      "sha256": "41793c3088557ce53e0a7096c33f547a28080b06ea8a7588a3795c650f7abe91",
+      "category": "development"
+    },
+    {
+      "path": "pilot2/evaluation-comparison/boxplot_recovery_time.png",
+      "bytes": 29673,
+      "sha256": "887917b55105b25f4f84db4d500a4686bfe1a62a3d9b53bf595d1fa3245e3e42",
+      "category": "development"
+    },
+    {
+      "path": "pilot2/evaluation-comparison/metrics_by_variant.csv",
+      "bytes": 1627,
+      "sha256": "7c51219f56ec36f8ce464f7e9f46c8b3e9211119bcf14162448d0537a9f72f8a",
+      "category": "development"
+    },
+    {
+      "path": "pilot2/evaluation-comparison/report.md",
+      "bytes": 3912,
+      "sha256": "7ff2280a9688f614edc91182c8b632b56910f659abc108983109f7b6d37d9200",
+      "category": "development"
+    },
+    {
+      "path": "pilot2/evaluation-comparison/runs_scored.csv",
+      "bytes": 29284,
+      "sha256": "4022672ed5221aea70905f9c99a7dab6a30ba752dcf8e4ebd4e9ffc39e885d65",
+      "category": "development"
+    },
+    {
+      "path": "pilot2/evaluation-comparison/selection.json",
+      "bytes": 302,
+      "sha256": "33609cbf2adf49af420da97f6c5d8a3329987636f0389c2b07b4d968614e0dc2",
+      "category": "development"
+    },
+    {
+      "path": "pilot2/journal.jsonl",
+      "bytes": 57537,
+      "sha256": "7dbaf75132432b18c6f927cdd5b53a11130262b46a0fe77e811fce726026f932",
+      "category": "development"
+    },
+    {
+      "path": "pilot2/results.jsonl",
+      "bytes": 468970,
+      "sha256": "d4b9846dc39f6e04409edb2434d247a0b57f4923868e3a264fcf0bb3e850c66b",
+      "category": "development"
+    },
+    {
+      "path": "pilot3/baseline_configs.json",
+      "bytes": 444,
+      "sha256": "a2286beeef4e46cb2dd028499fc3b0a97db042a9b11b840ac482d5ff8fa235e3",
+      "category": "development"
+    },
+    {
+      "path": "pilot3/baseline_routes.json",
+      "bytes": 1374,
+      "sha256": "c2ab878618bb04f26cb0de54e56cd8aae4326485f5c1b274e4ee038fb9c17604",
+      "category": "development"
+    },
+    {
+      "path": "pilot3/evaluation/accuracy_by_class.csv",
+      "bytes": 429,
+      "sha256": "26e16b58c9df9245fce5402e1f8e96535c9d8f9bbadc7977736cb502e6336f7d",
+      "category": "development"
+    },
+    {
+      "path": "pilot3/evaluation/boxplot_diagnosis_time.png",
+      "bytes": 25997,
+      "sha256": "b632b8c5b931a62bbb34804c311bcc0801d9cc80632fa0417a900ce25cbd31a6",
+      "category": "development"
+    },
+    {
+      "path": "pilot3/evaluation/boxplot_recovery_time.png",
+      "bytes": 28953,
+      "sha256": "8e35073f61de02a01ec8c320cc9405135da513d63a022a731593440faa662d44",
+      "category": "development"
+    },
+    {
+      "path": "pilot3/evaluation/metrics_by_variant.csv",
+      "bytes": 1594,
+      "sha256": "35bd16ff14404e5064f935fff9ddbed6b8c8000ccbbca867bb3eda8bdb2b8f1d",
+      "category": "development"
+    },
+    {
+      "path": "pilot3/evaluation/pilot-comparison.csv",
+      "bytes": 1011,
+      "sha256": "fe6dbfe4a016c5c4a47084ea2ac7733aff378e6aed0d03d63f9df6031508a961",
+      "category": "development"
+    },
+    {
+      "path": "pilot3/evaluation/readiness-summary.json",
+      "bytes": 16691,
+      "sha256": "e2d09ab16b5eb493fff212922716953b1eea3f4dac7d462ac95c9a30f6a519ec",
+      "category": "development"
+    },
+    {
+      "path": "pilot3/evaluation/report.md",
+      "bytes": 3955,
+      "sha256": "c96e59a184daceb10ee1a1f35cbeabda96e5e4c039dc60836aec09b89b96207a",
+      "category": "development"
+    },
+    {
+      "path": "pilot3/evaluation/runs_scored.csv",
+      "bytes": 30114,
+      "sha256": "1cc96725dc070ff7572a2c7e41bdafa1190497ee3ea5f4e97e50d74dd179b3e5",
+      "category": "development"
+    },
+    {
+      "path": "pilot3/evaluation/selection.json",
+      "bytes": 302,
+      "sha256": "62f88fe1099758070884532e99141dc2f8a8eba28b1cf31e161411b697789455",
+      "category": "development"
+    },
+    {
+      "path": "pilot3/journal.jsonl",
+      "bytes": 57537,
+      "sha256": "2352b75367207f419f917b4f391bff1ab2646701820a405ecdf059c0102ef3a4",
+      "category": "development"
+    },
+    {
+      "path": "pilot3/results.jsonl",
+      "bytes": 683655,
+      "sha256": "fd6795ff1d68755671d79a5c264eeb098ef74ed0a184ba09ce35601ea7f50568",
+      "category": "development"
+    },
+    {
+      "path": "targeted-v10-20261128T125843Z/baseline_configs.json",
+      "bytes": 444,
+      "sha256": "a2286beeef4e46cb2dd028499fc3b0a97db042a9b11b840ac482d5ff8fa235e3",
+      "category": "development"
+    },
+    {
+      "path": "targeted-v10-20261128T125843Z/baseline_routes.json",
+      "bytes": 1374,
+      "sha256": "c2ab878618bb04f26cb0de54e56cd8aae4326485f5c1b274e4ee038fb9c17604",
+      "category": "development"
+    },
+    {
+      "path": "targeted-v10-20261128T125843Z/journal.jsonl",
+      "bytes": 10341,
+      "sha256": "6aa74d86c945eb7cd52398f4c31fc7f2fcbec00b248e05c753dd005d0a13c3a2",
+      "category": "development"
+    },
+    {
+      "path": "targeted-v10-20261128T125843Z/results.jsonl",
+      "bytes": 117425,
+      "sha256": "e86524aa06ad8e6c0e8414d936d80b6f665a9805b90f661d418d858ed037dfad",
+      "category": "development"
+    },
+    {
+      "path": "targeted-v10-20261128T125843Z/summary.json",
+      "bytes": 950,
+      "sha256": "15b326ce3fe3b85f8c966c8e7b116e83bd9940aee9ad17384afd3a427bc7d623",
+      "category": "development"
+    },
+    {
+      "path": "targeted-v7-20261128T124211Z/baseline_configs.json",
+      "bytes": 444,
+      "sha256": "a2286beeef4e46cb2dd028499fc3b0a97db042a9b11b840ac482d5ff8fa235e3",
+      "category": "development"
+    },
+    {
+      "path": "targeted-v7-20261128T124211Z/baseline_routes.json",
+      "bytes": 1374,
+      "sha256": "c2ab878618bb04f26cb0de54e56cd8aae4326485f5c1b274e4ee038fb9c17604",
+      "category": "development"
+    },
+    {
+      "path": "targeted-v7-20261128T124211Z/journal.jsonl",
+      "bytes": 5178,
+      "sha256": "c9f03573283da4529a3cab28700c5adc9c7c24460122dd94fef7bff02ef1377e",
+      "category": "development"
+    },
+    {
+      "path": "targeted-v7-20261128T124211Z/results.jsonl",
+      "bytes": 59054,
+      "sha256": "0cd576081eb360f7db86271d9edc48ba4c2a46d5e8b5836a142bef0144dc5682",
+      "category": "development"
+    },
+    {
+      "path": "targeted-v7-20261128T124211Z/targeted-summary.json",
+      "bytes": 6801,
+      "sha256": "58f0db0b5c32157686b59fe3397e2082d0f4fb841d3c041cd4ed0c7719c5434b",
+      "category": "development"
+    },
+    {
+      "path": "targeted-v8-20261128T124939Z/baseline_configs.json",
+      "bytes": 444,
+      "sha256": "a2286beeef4e46cb2dd028499fc3b0a97db042a9b11b840ac482d5ff8fa235e3",
+      "category": "development"
+    },
+    {
+      "path": "targeted-v8-20261128T124939Z/baseline_routes.json",
+      "bytes": 1374,
+      "sha256": "c2ab878618bb04f26cb0de54e56cd8aae4326485f5c1b274e4ee038fb9c17604",
+      "category": "development"
+    },
+    {
+      "path": "targeted-v8-20261128T124939Z/journal.jsonl",
+      "bytes": 3450,
+      "sha256": "4726c6f94ed64aeda73530a0ed1f0947e3a028abd085a90a8e6def1d8eb63e3c",
+      "category": "development"
+    },
+    {
+      "path": "targeted-v8-20261128T124939Z/results.jsonl",
+      "bytes": 37490,
+      "sha256": "221e84457e782406ae0b0a61ab3ed14277fca3a9b8636a8c33795c6b46028096",
+      "category": "development"
+    },
+    {
+      "path": "targeted-v9-20261128T125222Z/baseline_configs.json",
+      "bytes": 444,
+      "sha256": "a2286beeef4e46cb2dd028499fc3b0a97db042a9b11b840ac482d5ff8fa235e3",
+      "category": "development"
+    },
+    {
+      "path": "targeted-v9-20261128T125222Z/baseline_routes.json",
+      "bytes": 1374,
+      "sha256": "c2ab878618bb04f26cb0de54e56cd8aae4326485f5c1b274e4ee038fb9c17604",
+      "category": "development"
+    },
+    {
+      "path": "targeted-v9-20261128T125222Z/journal.jsonl",
+      "bytes": 10341,
+      "sha256": "bf401bd31a231219b611be9625e2609d2607737bf3a1c281cd16efa1e51d910d",
+      "category": "development"
+    },
+    {
+      "path": "targeted-v9-20261128T125222Z/results.jsonl",
+      "bytes": 112127,
+      "sha256": "3be6ba47e4433e83c1b1005d215a777b0aa748b5df0c45e6eeddb00b6a8eb2f9",
+      "category": "development"
+    }
+  ]
+}
