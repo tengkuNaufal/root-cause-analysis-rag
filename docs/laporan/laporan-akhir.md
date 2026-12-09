@@ -31,7 +31,7 @@ RAG, GraphRAG, agen LLM untuk operasi jaringan, explainability.
 
 ## 4. Metodologi Eksperimen — [Fayyaz]
 4.1 Katalog 30 fault (10 kelas × 3 lokasi), versi beku (tag Git).
-4.2 Runner, jadwal 450 run, mekanisme revert dan resume.
+4.2 Runner, jadwal 600 run (450 agen + 150 regex), mekanisme revert dan resume. *Isi di `bagian-fayyaz.md`.*
 4.3 Metrik dan evaluator — *ambil dari `bagian-naufal.md` §C*.
 4.4 Penilaian explainability — *ambil dari `bagian-naufal.md` §D*.
 
